@@ -19,6 +19,7 @@ Community
 * [[Libraries]], available elsewhere
 * [[Idris Developer Meetings]]
 * [[The Zen of Idris]]
+* [[Non English Resources]]
 
 Development
 * [[Contributions Needed]]
