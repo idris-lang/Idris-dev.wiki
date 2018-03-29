@@ -9,6 +9,6 @@ Here are some Non-English resources and documentations for Idris:
 ### Books
 
 
-| Language                           | Link                                                | Description                                  |
-| ---------------------------------- | --------------------------------------------------- | -------------------------------------------- |
-| Simplified Chinese — 中文（简体） | [软件基础：Idris 语言描述](http://idris-zh.rtfd.io) | Software Foundations in Idris (in progress). |
+| Language                           | Link                                                                         | Description                                  |
+| ---------------------------------- | ---------------------------------------------------------------------------- | -------------------------------------------- |
+| Simplified Chinese — 中文（简体） | [软件基础：Idris 语言描述](https://github.com/Idris-zh/software-foundations) | Software Foundations in Idris (in progress). |
