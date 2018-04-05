@@ -14,7 +14,7 @@ If you need to be added to the organization (so you can have bugs assigned to yo
 # Documentation and support
 The documentation, the [official tutorial](https://idris.readthedocs.org/en/latest/tutorial/) in particular, will hopefully get you quite far in using Idris, but it must be noted that there are still some important features on which the documentation is spotty. The [mailing list](http://groups.google.com/group/idris-lang) and the Freenode channel are active and helpful, however, if you get stuck, and once you learn something that you did not find in the documentation, do consider [contributing to the tutorial](https://github.com/idris-hackers/idris-tutorial) or [to the language reference/manual](https://idris.readthedocs.org/en/latest/reference/index.html)!
 * [Official Idris tutorial](https://idris.readthedocs.org/en/latest/tutorial/)
-* [Official Idris FAQ (maintained by Edwin Brady)](https://idris.readthedocs.org/en/latest/faq/)
+* [Official Idris FAQ (maintained by Edwin Brady)](https://idris.readthedocs.io/en/latest/faq/faq.html)
 * [Unofficial FAQ (maintained by anyone who wants to)](https://github.com/idris-lang/Idris-dev/wiki/Unofficial-FAQ)
 * [Generated API docs](http://www.idris-lang.org/docs/)
 * You can post questions to the [mailing list](http://groups.google.com/group/idris-lang), and #idris on Freenode is generally fairly active.
