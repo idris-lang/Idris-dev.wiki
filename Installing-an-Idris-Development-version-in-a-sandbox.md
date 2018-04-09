@@ -71,7 +71,7 @@ However, if you wish to make use of this development version in other projects o
 There are a few simple steps you can follow to ensure that your development version is kept up-to-date when following bleeding edge Idris development.
 
 1. Never work on the `master` branch. Also work on dev branches that your create.
-2. Periodically ensure your copy of `master` is uptodate. The git commands are:
+2. Periodically ensure your copy of `master` is up to date. The git commands are:
 ```sh
 git checkout master
 git fetch upstream master
