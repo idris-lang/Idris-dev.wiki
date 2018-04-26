@@ -20,7 +20,7 @@ Interactive editing commands in different editors:
     <tr>
       <td>Add definition </td>
       <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>C-c C-s</td>
       <td>Cntl-Alt-A</td>
       <td>LocalLeader&nbsp;d</td>
     </tr>
