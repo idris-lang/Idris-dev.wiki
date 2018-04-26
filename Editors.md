@@ -55,7 +55,7 @@ Interactive editing commands in different editors:
     <tr>
       <td>Reload</td>
       <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>C-c C-l</td>
       <td>Cntl-Alt-R</td>
       <td>LocalLeader&nbsp;r</td>
     </tr>
