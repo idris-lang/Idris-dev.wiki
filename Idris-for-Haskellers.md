@@ -7,7 +7,7 @@ Things to look out for when expecting Idris to be Haskell:
 * `deriving` does not work yet.
 * Operators for cons and type annotations are swapped. Type annotations are denoted in Idris by `:` rather than `::`. Thus Idris's cons operator is `::`.
 * In Idris there is no `undefined`, holes (such as `?hole`) can be used instead of `undefined`. Also, `believe_me` from the built-in-s can be used to define `undefined`. 
-* Haskell's `error` is in `Debug.Error.error` (`Debug.Error.error` is not really like Haskell's `error` though because it won't get caught like it can in Haskell.)
+* Haskell's `error` is in `Debug.Error.error` (`Debug.Error.error` is not really like Idris's `error` though because it won't get caught like it can in Haskell.)
 *  Idris' Template-Haskell is "reflected elaboration"
 * `fmap` is `map` in Idris.
 * Record syntax has a slightly [different](http://docs.idris-lang.org/en/latest/tutorial/typesfuns.html#records) syntax in Idris, notably, records have only one constructor in Idris, unlike in Haskell, where records can have multi constructors. Why this limitation ? Multi constructor records have non-total accessor functions.
