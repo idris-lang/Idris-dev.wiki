@@ -8,6 +8,7 @@ Things change, so please bear this in mind when consuming the material. Where po
 | Title                | Description                                         | Date | Version of Idris |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
 | [Short intro by F. Teegen](http://www-ps.informatik.uni-kiel.de/~mh/lehre/seminare/ws14_master/docs/Teegen.pdf) | Seminar Article | | |
+| [Hello World in Idris](http://helloworldcollection.de/#Idris) | Simple Idris Hello World program in the Hello World Collection | | |
 
 
 # Books
