@@ -21,7 +21,7 @@ The above method doesn't work as the `cabal-install` packaged with Ubuntu 16.04 
 
 One workaround is to use stack instead.
 
-Another is to add the [GHC PPA](https://launchpad.net/~hvr/+archive/ubuntu/ghc) to your apt sources and install cabal-install-2.0 from there, and then add `/opt/cabal/bin` to the PATH.
+Another is to add the [GHC PPA](https://launchpad.net/~hvr/+archive/ubuntu/ghc) to your apt sources and install cabal-install-2.0 from there, and then add `/opt/cabal/bin` to the PATH. Also add `$HOME/.cabal/bin` to the PATH as above.
 
 ## Idris
 ```bash
