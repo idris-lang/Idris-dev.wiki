@@ -9,3 +9,7 @@ Idris' implementation has a number of intermediate languages that back end devel
     <edwinb> oh, LDecl is lambda lifted too
 
 Obviously this page wants expanding! For those new to them, [lambda lifting](http://en.wikipedia.org/wiki/Lambda_lifting) and [ANF](https://en.wikipedia.org/wiki/A-normal_form) both have tolerable wikipedia pages and are familiar to many functional compiler programmers, so it should be possible to find people to ask questions. Has anyone taken enough of a look at eg StackOverflow to know if there are good answers?
+
+Idris-Compilation-Pipeline : https://github.com/idris-lang/Idris-dev/wiki/Idris-Compilation-Pipeline
+
+Idris Compilation paper :  https://eb.host.cs.st-andrews.ac.uk/drafts/compile-idris.pdf
