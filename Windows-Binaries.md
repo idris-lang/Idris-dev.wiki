@@ -15,3 +15,5 @@ Older binaries are archived [here](https://neon.se/idris.html).
 **I get a dialog that libwinpthread.dll is missing when trying to run my program**
 
 Idris links the run-time system dynamically with the threading library. The pthread DLL is in the idris/mingw/bin folder, you can get it from there, or just put that folder in the PATH.
+
+Adding idris and idris/mingw/bin folders to PATH is a good idea if you plan to follow the official tutorial.
