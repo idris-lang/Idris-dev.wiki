@@ -14,6 +14,7 @@ Binary Packages
 
 Tool Support
  * [[Editors]]
+ * [Build tools | Package managers](https://github.com/idris-lang/Idris-dev/wiki/Build-tools-%7C-Package-managers)
 
 Community
 * [[Libraries]], available elsewhere
