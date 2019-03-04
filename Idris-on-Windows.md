@@ -34,7 +34,7 @@ The installation instructions assume that GHC has already been installed.
     - If you have a space in your windows account name, this will fail to make necessary configs
     - If so, set your Windows environment variable HOME to c:\Ming64\Home\YourNameHereNoSpaces
     - You'll still have a problem with spaces at the end of make-install process copying header files - consider another account
-    - In your new account edit .bash_profile, and add something that can get you to GHC and Cabal
+    - In your new account edit .bash_profile, and add something that can get you to GHC and Cabal ***important: make sure there are no hidden newlines when pasting this***
 
         `
         if [ -d "/c/Program Files/Haskell Platform/8.0.2/bin/" ] ; then
@@ -55,7 +55,8 @@ The installation instructions assume that GHC has already been installed.
 4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi`.
 5. Clone the Idris repo in a place to your liking and cd to that directory.
 6. Say that you want libffi support by making a `custom.mk`containing `CABALFLAGS += -f FFI` in the Idris-dev directory. This flag enables use of the FFI from the REPL.
-7. Start the build with `make`
+7. run `cabal update` (`echo $PATH` and `which cabal` are useful for determining whether cabal can be found)
+8. Start the build with `make`
     - If you have a space in your username, this will fail late in the build/install copying C header files to your windows account; but I think the initial and final EXE will have been built (really just dodge the account with the space).
 
 ### Note on building a 32-bit version
