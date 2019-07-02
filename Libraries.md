@@ -51,6 +51,7 @@ Here are some third-party libraries for Idris:
 | libmicrohttpd | Bindings for GNU libmicrohttpd | [Idris microhttpd](https://github.com/colin-adams/idris-libmicrohttpd)|
 | libwebsockets | Bindings for libwebsockets | [Idris libwebsockets](https://github.com/colin-adams/idris-libwebsockets)|
 | baseline | Line-editing API (similar to readline) via FFI bindings to Editline. | [laserpants/baseline-idris](https://github.com/laserpants/baseline-idris)
+| Box2D                | Bindings for Box2D physics engine                   | [corazza/idris-box2d](https://github.com/corazza/idris-box2d)
 
 ### JavaScript
 
