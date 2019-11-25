@@ -52,7 +52,7 @@ The installation instructions assume that GHC has already been installed.
 
 3. Update MSYS2 packages by running `pacman -Syu`
     - May have to run this a few times, killing console window between runs until you see no action
-4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi`.
+4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi libffi-devel`.
 5. Clone the Idris repo in a place to your liking and cd to that directory.
 6. Say that you want libffi support by making a `custom.mk`containing `CABALFLAGS += -f FFI` in the Idris-dev directory. This flag enables use of the FFI from the REPL.
 7. run `cabal update` (`echo $PATH` and `which cabal` are useful for determining whether cabal can be found)
