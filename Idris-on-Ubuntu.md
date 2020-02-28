@@ -3,10 +3,10 @@ This page details installation instructions for Idris 1 on Ubuntu. These instruc
 To install Idris on Ubuntu we'll need a Haskell environment first. To obtain a Haskell environment, follow the instructions on [haskell.org](https://www.haskell.org/downloads/).
 
 ## Haskell Environment
-The Idris compiler is written in Haskell, so we need the Haskell compiler 'GHC' installed.
+The Idris compiler is written in Haskell, so we need the Haskell compiler 'GHC' installed. The Idris build also needs `make`.
 
 ```bash
-sudo apt-get install cabal-install
+sudo apt-get install cabal-install make
 ```
 
 Once this has been installed we then download a list of the latest available packages from Hackage:
