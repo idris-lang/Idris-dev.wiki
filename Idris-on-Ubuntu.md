@@ -32,7 +32,7 @@ cabal install idris
 ```
 Once install the Idris executable will be available at `~/.cabal/bin/idris`.
 
-## Caveat
+### Caveat
 
 If you run out of memory while attempting to link Idris, try using `ld.gold`, by doing:
 
