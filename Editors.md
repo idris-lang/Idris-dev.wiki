@@ -7,7 +7,6 @@
 - Spacemacs: https://github.com/syl20bnr/spacemacs/tree/master/layers/%2Blang/idris
 - Sublime: https://github.com/idris-hackers/idris-sublime
 - Vim mode: https://github.com/idris-hackers/idris-vim
-  - Pretty printing symbols in vim: https://github.com/japesinator/vim-IdrisConceal
 - Visual Studio Code: https://github.com/zjhmale/vscode-idris
 
 # Interactive Editing Commands
