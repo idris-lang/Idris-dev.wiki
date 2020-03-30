@@ -17,7 +17,7 @@ Idris provides a useful backend for interactive editing, this are some key bindi
 |---------------------:|:----------:|:----------:|:----------:|:------------:|
 | Reload               |            | Cntl-Alt-R | C-c C-l    |LocalLeader r |
 | Type-check name      | :t         | Cntl-Alt-T | C-c C-t    |LocalLeader t |
-| Documentation        | :doc       | Cntl-Alt-D | C-c C-d d  |LocalLeader d |
+| Documentation        | :doc       | Cntl-Alt-D | C-c C-d d  |LocalLeader h |
 | Add definition       |            | Cntl-Alt-A | C-c C-s    |LocalLeader d |
 | Case split           |            | Cntl-Alt-C | C-c C-c    |LocalLeader c |
 | 'with' insertion     |            | Cntl-Alt-W | C-c C-w    |LocalLeader w |
