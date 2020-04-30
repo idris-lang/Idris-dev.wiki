@@ -22,8 +22,6 @@ Idris provides a useful backend for interactive editing, this are some key bindi
 | Case split           |            | Cntl-Alt-C | C-c C-c    |LocalLeader c |
 | 'with' insertion     |            | Cntl-Alt-W | C-c C-w    |LocalLeader w |
 | Match                |            | Cntl-Alt-M | C-c C-s    |LocalLeader mc|
-| Search               |            | Cntl-Alt-S |            |LocalLeader p |
-| Lift hole            |            | Cntl-Alt-L |            |LocalLeader l |
-|Attempt to solve hole |            |            | C-c C-a    |              |
-| Extract hole         |            |            | C-c C-e    |              |
+| Search               |            | Cntl-Alt-S | C-c C-a    |LocalLeader p |
+| Lift hole            |            | Cntl-Alt-L | C-c C-e    |LocalLeader l |
 | Add missing cases    |            |            | C-c C-m    |              |
