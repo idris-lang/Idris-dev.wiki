@@ -89,7 +89,7 @@ It's covered in section 12.6 JavaScript Target of the tutorial. Some [JavaScript
 
 ## Is there some documentation for the standard lib? List of functions?
 
-API documentation for the shipped packages is listed on [the documentation page](http://www.idris-lang.org/documentation/) Unfortunately, the default prelude and shipped packages for `Idris` are not necessarily complete with regards to documentation.
+API documentation for the shipped packages is listed on [the documentation page](https://www.idris-lang.org/pages/documentation.html) Unfortunately, the default prelude and shipped packages for `Idris` are not necessarily complete with regards to documentation.
 Other ways to find functions include:
 
 + REPL commands:
