@@ -25,6 +25,7 @@ Here are some third-party libraries for Idris:
 | lens                 | van Laarhoven lenses for Idris                      | [HuwCampbell/idris-lens](https://github.com/HuwCampbell/idris-lens) |
 | idris-containers     | Various data structures for use in the Idris Language. | [jfdm/idris-containers](https://github.com/jfdm/idris-containers)
 | idris-bytes          | FFI-based byte buffers for Idris                    | [ziman/idris-bytes](https://github.com/ziman/idris-bytes)
+| idris-time           | A simple Time library(a port of GHC Time)           | [gdevanla/idris-time](https://github.com/gdevanla/idris-time)
 
 ### Testing
 
