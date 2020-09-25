@@ -26,6 +26,7 @@ Here are some third-party libraries for Idris:
 | idris-containers     | Various data structures for use in the Idris Language. | [jfdm/idris-containers](https://github.com/jfdm/idris-containers)
 | idris-bytes          | FFI-based byte buffers for Idris                    | [ziman/idris-bytes](https://github.com/ziman/idris-bytes)
 | idris-time           | A simple Time library(a port of GHC Time)           | [gdevanla/idris-time](https://github.com/gdevanla/idris-time)
+| IdrisPipes           | [Stream-processing in Idris](https://deque.blog/2017/11/02/idrispipes-a-library-for-composable-and-effectful-stream-processing-in-idris/)  | [QuentinDuval/IdrisPipes](https://github.com/QuentinDuval/IdrisPipes)
 
 ### Testing
 
