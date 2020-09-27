@@ -1,3 +1,8 @@
+## Other listings maintained elsewhere
+
+- [idris-ecosystem](https://github.com/xgrommx/idris-ecosystem)
+- [awesome-idris](https://github.com/joaomilho/awesome-idris)
+
 Here are some third-party libraries for Idris:
 
 ### Parsing
