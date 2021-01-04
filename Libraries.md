@@ -111,3 +111,4 @@ Here are some third-party libraries for Idris:
 | Crypto               | Implementation of cryptographic primitives using Idris | [idris-hackers/idris-crypto](https://github.com/idris-hackers/idris-crypto)
 | Refined              | Port of Scala/Haskell Refined library to Idris | [janschultecom/idris-refined](https://github.com/janschultecom/idris-refined)
 | TMustache            | Total Logic-Less Templating Library using Type Providers | [gallais/idris-tmustache](https://github.com/gallais/idris-tmustache)
+| Deriving             | Deriving some interfaces for data types | [KeenS/idris-deriving](https://github.com/KeenS/idris-deriving)
