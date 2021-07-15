@@ -29,7 +29,6 @@ Second we step into that directory, and turn it into a sandbox:
 
 ```bash
 cd dev
-cabal sandbox init
 cabal update
 ```
 
