@@ -16,20 +16,14 @@ export PATH=$PATH:.cabal-sandbox/bin
 The first step in our installation process is to install external and internal dependencies that can be satisfied by our system's package manager.
 [Instructions for your favourite platform are available.](https://github.com/idris-lang/Idris-dev/wiki/Installation-Instructions).
 
-## Clone and Initialise Sandbox
+## Clone the Idris repo
 
 With the dependencies resolved we can then set up our installation environment.
 First we obtain the latest version:
 
 ```bash
 git clone git://github.com/idris-lang/Idris-dev dev
-```
-
-Second we step into that directory, and turn it into a sandbox:
-
-```bash
 cd dev
-cabal update
 ```
 
 ## Installing Idris
@@ -37,6 +31,7 @@ cabal update
 If you are interested in the dependencies that will be installed during installation , the following command will list them.
 
 ```bash
+cabal update
 cabal install --dry-run --only-dependencies | highlight-versions 
 ```
 
