@@ -1,3 +1,7 @@
+***
+**NOTE:** Cabal's Sandbox feature is now obsolete (see: https://github.com/haskell/cabal/issues/6866)
+***
+
 This page documents how a development version of `Idris` can be installed using [cabal-sandboxes](https://www.haskell.org/cabal/users-guide/installing-packages.html#developing-with-sandboxes).
 
 These instructions have been tested on both Ubuntu 14.04 LTS and Debian Jessie, however, it is assumed that most of these instructions should apply equally well to other systems.
