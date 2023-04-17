@@ -2,11 +2,11 @@ This is a binary build of Idris for Windows. It includes everything needed to ru
 
 ### Windows 64-bit
 
- * [idris-1.3.3-win64.exe (49MB self-extracting archive)](https://linkify.me/UUyPjE5) [(as 7z)](https://neon.se/idris/idris-1.3.3-win64.7z)
+ * [idris-1.3.3-win64.exe (49MB self-extracting archive)](https://neon.se/idris/idris-1.3.3-win64.exe) [(as 7z)](https://neon.se/idris/idris-1.3.3-win64.7z)
 
 ### Windows 32-bit
 
- * [idris-1.3.2-win32.exe (48MB self-extracting archive)](https://neon.se/idris/idris-1.3.1-win32.exe) [(as 7z)](https://neon.se/idris/idris-1.3.2-win32.7z)
+ * [idris-1.3.2-win32.exe (48MB self-extracting archive)](https://neon.se/idris/idris-1.3.2-win32.exe) [(as 7z)](https://neon.se/idris/idris-1.3.2-win32.7z)
 (There's no 32-bit for version 1.3.3)
 Older binaries are archived [here](https://neon.se/idris.html).
 
