@@ -16,6 +16,7 @@ Things change, so please bear this in mind when consuming the material. Where po
 | Title                | Description                                         | Date | Version of Idris |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
 | [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris) | by Edwin Brady (Manning Publications). |  2015-09-15  | 1.0 |
+| [Introduction to Dependent Types with Idris](https://doi.org/10.1007/978-1-4842-9259-4) | by Boro Sitnikovski (Apress). |  2023-03-17  |  |
 |[Seven More Languages in Seven Weeks](https://pragprog.com/book/7lang/seven-more-languages-in-seven-weeks)| Idris is one of the Seven Languages. | November 2014| 0.9.14|
 
 # Blogs, wikis
